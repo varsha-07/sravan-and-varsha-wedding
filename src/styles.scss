@@ -1,1 +1,18 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+    margin: 0;
+}
+
+body::after {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    z-index: -9999;
+    pointer-events: none;
+    content:
+        url("./assets/IMG_1016.png") url("./assets/Logo.png") url("./assets/maatha.png") url("./assets/pandiri.png") url("./assets/mehendi.png") url("./assets/IMG_0967.png") url("./assets/bride-and-groom-blessing.png") url("./assets/all-gods.png") url("./assets/IMG_1016.png") url("./assets/Logo.png") url("./assets/maatha.png") url("/sravan-and-varsha-wedding/assets/IMG_1016.png") url("/sravan-and-varsha-wedding/assets/Logo.png") url("/sravan-and-varsha-wedding/assets/maatha.png") url("/sravan-and-varsha-wedding/assets/pandiri.png") url("/sravan-and-varsha-wedding/assets/mehendi.png") url("/sravan-and-varsha-wedding/assets/IMG_0967.png") url("/sravan-and-varsha-wedding/assets/bride-and-groom-blessing.png") url("/sravan-and-varsha-wedding/assets/all-gods.png") url("/sravan-and-varsha-wedding/assets/bride-and-groom.png");
+}
+
+title {
+    font-family: "Tangerine", sans-serif;
+}
